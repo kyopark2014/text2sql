@@ -4,7 +4,6 @@ import json
 import traceback
 import boto3
 import os
-from langchain_community.utilities.tavily_search import TavilySearchAPIWrapper
 
 logging.basicConfig(
     level=logging.INFO,  # Default to INFO level
