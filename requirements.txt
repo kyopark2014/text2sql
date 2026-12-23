@@ -7,3 +7,5 @@ langchain-text-splitters
 boto3
 opensearch-py
 PyYAML
+requests
+beautifulsoup4
